@@ -351,4 +351,3 @@ Multiple fallback strategies:
 - Permission guide: `core/permissions/docs/PERMISSION_SYSTEM_GUIDE.md`
 - Profile validation: `core/docs/PROFILE_VALIDATION.md`
 - HuggingFace local: `core/docs/HUGGINGFACE_LOCAL_PROVIDER.md`
-- Chat serialization: `core/docs/CHAT_SERIALIZATION.md`

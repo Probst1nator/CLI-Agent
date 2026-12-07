@@ -29,7 +29,7 @@ python main.py --isolated --gui
 ```
 
 Each `--isolated` run gets a fully isolated Docker container.  
-**See:** [ISOLATED_MODE.md](ISOLATED_MODE.md) for details.
+**See:** [ISOLATED_MODE.md](../../docker_files/docs/ISOLATED_MODE.md) for details.
 
 ---
 

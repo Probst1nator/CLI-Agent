@@ -204,7 +204,6 @@ Scripts that generate logs use automatic rotation:
 
 ## Related Documentation
 
-- [Logging System](../docs/LOGGING.md): Comprehensive logging architecture documentation
-- [Debugging Enhancements](../docs/DEBUGGING_ENHANCEMENTS.md): Request tracing and error handling
+- [Logging System](../shared/docs/LOGGING.md): Comprehensive logging architecture documentation
 - [Main README](../README.md): Installation and usage guide
 - [CLAUDE.md](../CLAUDE.md): Development guide and architecture overview

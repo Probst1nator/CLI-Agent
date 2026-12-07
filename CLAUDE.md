@@ -45,7 +45,7 @@ pyright                   # Type checking
 - **api/** - FastAPI backend: `server.py` (WebSocket/REST), `audio_api.py` (Whisper/TTS)
 - **agent/** - Agent loop (`core/agent_loop.py`), command processing (`core/command_processor.py`), input handling
 - **tools/** - Auto-discovered tool implementations (see `tools/CLAUDE.md` for tool development guide)
-- **frontend/** - Vanilla JS web UI (see `frontend/CLAUDE.md` for frontend architecture)
+- **frontend/** - Vanilla JS web UI (see `frontend/INDEX.md`)
 - **shared/** - Audio processing (`utils_audio.py`), Docker runner, search providers, RAG utilities
 
 ### Tool System
@@ -64,7 +64,7 @@ Vanilla JavaScript with WebSocket communication. Module load order in `index.htm
 2. Core modules: renderers → websocket → chat-state → audio
 3. main.js (orchestrator) must be last
 
-See `frontend/CLAUDE.md` for component details.
+See `frontend/INDEX.md` for component details.
 
 ### Test Levels
 

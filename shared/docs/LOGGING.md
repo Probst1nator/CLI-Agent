@@ -326,8 +326,6 @@ logging.error("Error")
 ## Related Documentation
 
 - **Audio System**: See `shared/utils_audio.py` for TTS implementation
-- **Tool System**: See `docs/TOOLS.md` for tool development
-- **Error Handling**: See `docs/ERROR_HANDLING.md` for exception patterns
 - **File Management**: See `core/file_manager.py` for temp file cleanup
 
 ## Examples

@@ -139,6 +139,5 @@ Error format:
 ```
 
 ## Related Documentation
-- `BACKEND_FRONTEND_ARCHITECTURE.md`: Current API architecture
 - `CLAUDE.md`: LLM routing architecture section
 - `core/llm_router.py`: Implementation reference

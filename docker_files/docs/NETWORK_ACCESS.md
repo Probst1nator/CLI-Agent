@@ -207,6 +207,4 @@ timeout 2 bash -c "echo > /dev/tcp/HOST/PORT" && echo "Open" || echo "Blocked"
 ## Related Documentation
 
 - [Docker Multi-Container Setup](DOCKER_MULTI_CONTAINER.md) - Container orchestration
-- [Architecture Overview](ARCHITECTURE.md) - System architecture
-- [Ollama Integration](OLLAMA_INFO.md) - Local model configuration
-- [Permission System](PERMISSION_SYSTEM.md) - File system security
+- [Permission System](../../core/permissions/docs/PERMISSION_SYSTEM.md) - File system security

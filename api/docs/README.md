@@ -176,7 +176,6 @@ The API layer delegates to agent commands:
 
 ## Related Documentation
 
-- Backend/Frontend architecture: `api/docs/BACKEND_FRONTEND_ARCHITECTURE.md`
 - Chat state sync: `api/docs/CHAT_STATE_SYNC.md`
 - Session sharing: `api/docs/SESSION_SHARING.md`
 - Frontend integration: `/frontend/docs/README.md`
